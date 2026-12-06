@@ -1,5 +1,7 @@
 # Kotlin coroutines
 
+![Kotlin coroutines title above violet and teal paths that split and rejoin](docs/readme-header.jpg)
+
 These are my Kotlin coroutine notes and runnable examples. I use them to test ideas and understand
 behavior that is easy to misread. Each example is small enough to read on its own.
 
